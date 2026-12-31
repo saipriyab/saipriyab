@@ -25,9 +25,8 @@ An astute learner currently having experience with the below technologies.
 ---
 
 
- ![Snake animation]([(https://github.com/saipriyab/saipriyab/blob/output/github-contribution-grid-snake.gif))
+ ![Snake animation](https://github.com/saipriyab/saipriyab/blob/main/github-contribution-grid-snake.svg)
 
-![](https://komarev.com/ghpvc/?username=saipriyab)
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=saipriyab)](https://git.io/streak-stats)
 
